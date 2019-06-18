@@ -5,7 +5,7 @@ From the paper:
 4. minimum coverage of 39 per site in at least five individuals per population of the in-group species and one individual of each out-group species. 
 5. The ancestral state was called when at least two of the three groups (in-group species, red-breasted flycatcher and snowy-browed flycatcher) were monomorphic for a given allele.
 
-Is #3 a mean over all samples or over alla SNPs/sample. How does #4 work when they onyl have four of each in-group?
+Is #3 a mean over all samples or over alla SNPs/sample.
 
 The information available for each SNP: GT:AD:DP:GQ:PGT:PID:PL.
 GT = Genotype
