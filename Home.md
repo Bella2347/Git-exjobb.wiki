@@ -1,1 +1,10 @@
-Welcome to the Git-exjobb wiki!
+The aim of this project is to assess patterns of LD to infer regional variation in recombination rate in red-breasted and taiga flycatchers, which will then be compared to the recombination rate in collared flycatcher. In addition to that, possible deleterious mutations will be predicted in order to see if the distribution of deleterious mutations is correlated to the differentiation landscape between the species or the genetic diversity within the species. The priority of the project is to deliver an estimation of the recombination rate for the red-breasted and taiga flycatchers. 
+
+Work flow:
+* Possibly do some additional filtering of the data.
+* Phase SNPs (determine the haplotypes) for the red-breasted and taiga flycatchers.
+* Find the ancestral state of the alleles using whole-genome data from other flycatchers including the outgroup _Ficedula hyperythra_.
+* Estimate the recombination rate for the two flycatcher species using the phased SNPs and the ancestral state.
+* Analyse the recombination landscape by finding the correlation between the red-breasted, taiga and collared flycatchers and compare the recombination landscape to the differentiation patterns between the species.
+* Find possible deleterious mutations in the two flycatcher species.
+* Compare the distribution of deleterious mutations to the differentiation landscape between the species and the genetic diversity within the species.
