@@ -10,3 +10,6 @@ Work flow:
 * Analyse the recombination landscape by finding the correlation between the red-breasted, taiga and collared flycatchers and compare the recombination landscape to the differentiation patterns between the species.
 * Find possible deleterious mutations in the two flycatcher species.
 * Compare the distribution of deleterious mutations to the differentiation landscape between the species and the genetic diversity within the species.
+
+# References
+Kawakami T, Mugal CF, Suh A, Nater A, Burri R, Smeds L, Ellegren H. 2017. Whole-genome patterns of linkage disequilibrium across flycatcher populations clarify the causes and consequences of fine-scale recombination rate variation in birds. Molecular Ecology 26: 4158–4172.
