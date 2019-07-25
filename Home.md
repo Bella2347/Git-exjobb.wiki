@@ -1,4 +1,6 @@
-The aim of this project is to assess patterns of LD to infer regional variation in recombination rate in red-breasted and taiga flycatchers, which will then be compared to the recombination rate in collared flycatcher. In addition to that, possible deleterious mutations will be predicted in order to see if the distribution of deleterious mutations is correlated to the differentiation landscape between the species or the genetic diversity within the species. The priority of the project is to deliver an estimation of the recombination rate for the red-breasted and taiga flycatchers. 
+The aim of this project is to assess patterns of LD to infer regional variation in recombination rate in red-breasted and taiga flycatchers, which will then be compared to the recombination rate in collared flycatcher. In addition to that, possible deleterious mutations will be predicted in order to see if the distribution of deleterious mutations is correlated to the differentiation landscape between the species or the genetic diversity within the species. The priority of the project is to deliver an estimation of the recombination rate for the red-breasted and taiga flycatchers.  
+
+The approach will to a large extent follow the paper by Kawakami et al. (2017).  
 
 Work flow:
 * Possibly do some additional filtering of the data.
