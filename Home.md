@@ -9,7 +9,11 @@ Work flow:
 * Estimate the recombination rate for the two flycatcher species using the phased SNPs and the ancestral state.
 * Analyse the recombination landscape by finding the correlation between the red-breasted, taiga and collared flycatchers and compare the recombination landscape to the differentiation patterns between the species.
 * Find possible deleterious mutations in the two flycatcher species.
-* Compare the distribution of deleterious mutations to the differentiation landscape between the species and the genetic diversity within the species.
+* Compare the distribution of deleterious mutations to the differentiation landscape between the species and the genetic diversity within the species.  
+
+A simplistic figure of the flycatchers of interest.
+
+![flycatchers](https://github.com/Bella2347/Git-exjobb/blob/master/images/Ritningar%20f%C3%A5glar-1.png)
 
 # References
 Kawakami T, Mugal CF, Suh A, Nater A, Burri R, Smeds L, Ellegren H. 2017. Whole-genome patterns of linkage disequilibrium across flycatcher populations clarify the causes and consequences of fine-scale recombination rate variation in birds. Molecular Ecology 26: 4158–4172.
