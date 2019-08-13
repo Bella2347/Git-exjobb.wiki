@@ -13,7 +13,7 @@ Work flow:
 
 A simplistic figure of the flycatchers of interest.
 
-![flycatchers](https://github.com/Bella2347/Git-exjobb/blob/master/images/Ritningar%20f%C3%A5glarv2-1.png)
+![flycatchers](https://github.com/Bella2347/Git-exjobb/blob/master/images/Ritningar%20f%C3%A5glarv3-1.png)
 
 # References
 Kawakami T, Mugal CF, Suh A, Nater A, Burri R, Smeds L, Ellegren H. 2017. Whole-genome patterns of linkage disequilibrium across flycatcher populations clarify the causes and consequences of fine-scale recombination rate variation in birds. Molecular Ecology 26: 4158–4172.  
