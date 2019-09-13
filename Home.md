@@ -15,7 +15,9 @@ A simplistic figure of the flycatchers of interest.
 
 ![flycatchers](https://github.com/Bella2347/Git-exjobb/blob/master/images/Ritningar%20f%C3%A5glarv3.png)
 
-# References
+# References  
+Booker TR, Ness RW, Keightley PD. 2017. The Recombination Landscape in Wild House Mice Inferred Using Population Genomic Data. Genetics 207: 297–309.
+
 Kawakami T, Smeds L, Backström N, Husby A, Qvarnström A, Mugal CF, Olason P, Ellegren H. 2014. A high-density linkage map enables a second-generation collared flycatcher genome assembly and reveals the patterns of avian recombination rate variation and chromosomal evolution. Molecular Ecology 23: 4035–4058.  
 
 Kawakami T, Mugal CF, Suh A, Nater A, Burri R, Smeds L, Ellegren H. 2017. Whole-genome patterns of linkage disequilibrium across flycatcher populations clarify the causes and consequences of fine-scale recombination rate variation in birds. Molecular Ecology 26: 4158–4172.  
